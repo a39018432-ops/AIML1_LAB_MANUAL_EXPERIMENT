@@ -1,0 +1,55 @@
+body {
+    font-family: "Agency FB", serif;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    border: 2px solid black;
+    padding: 10px;
+    min-height: 180px;
+}
+
+header {
+    display: block;
+    background-color: lightgray;
+    text-align: center;
+    padding: 20px;
+    font-size: 24px;
+}
+
+span {
+    display: inline;
+    color: red;
+}
+
+.menu {
+    margin-top: 15px;
+}
+
+.menu a {
+    display: block;
+    float: left;
+    background-color: lightblue;
+    color: purple;
+    padding: 10px;
+    margin-right: 10px;
+    text-decoration: none;
+}
+
+.clear {
+    clear: both;
+}
+
+.menu2 {
+    margin-top: 15px;
+}
+
+.menu2 a {
+    display: inline-block;
+    background-color: lightgreen;
+    color: purple;
+    padding: 10px;
+    margin-right: 10px;
+    text-decoration: none;
+}
